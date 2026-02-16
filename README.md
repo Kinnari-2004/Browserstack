@@ -1,6 +1,6 @@
 # Selenium Automation – BrowserStack Technical Assignment
 
-A professional web scraping automation project that extracts articles from El País Opinion section, translates titles to English, analyzes word frequency, and executes tests across multiple browsers and devices using BrowserStack.
+A web scraping automation project that extracts articles from El País Opinion section, translates titles to English, analyzes word frequency, and executes tests across multiple browsers and devices using BrowserStack.
 
 ---
 
@@ -75,15 +75,22 @@ RAPID_API_HOST=google-translate113.p.rapidapi.com
 ---
 
 ## ▶️ Run the Project
-Install all dependencies:
-```bash
-pip install -r requirements.txt
-```
 
-### Run Both Local + BrowserStack (Recommended)
+### Run Both Local + BrowserStack
 ```bash
 python main.py
 ```
+
+Local
+```bash
+python main.py --env local
+```
+
+BrowserStack
+```bash
+python main.py --env browserstack
+```
+
 
 This will:
 1. Execute locally on Chrome (with image downloads)
@@ -184,26 +191,4 @@ https://automate.browserstack.com/projects/ElPais+Scraper/builds/Parallel+Execut
 - **Python Threading** - Parallel execution
 - **dotenv** - Environment variable management
 
----
-
-## 📦 Dependencies
-
-See `requirements.txt`:
-```
-selenium>=4.0.0
-webdriver-manager>=4.0.0
-requests>=2.28.0
-python-dotenv>=1.0.0
-```
-
-
-
-## 📈 Performance Metrics
-
-- **Local Execution:** ~30-45 seconds (5 articles + images)
-- **BrowserStack Parallel:** ~60-90 seconds (5 sessions × 5 articles)
-- **Translation:** ~2-3 seconds (5 API calls)
-
 This implementation demonstrates end-to-end Selenium automation with API integration, parallel execution, and BrowserStack cloud testing.
-- **Total Execution Time:** ~90-120 seconds (both modes)
-
