@@ -108,7 +108,6 @@ Tests execute in parallel across **5 different platforms**:
 | Mobile | Android 12 | Chrome | Samsung Galaxy S22 Ultra |
 | Mobile | iOS 15 | Safari | iPhone 13 |
 
-Configuration can be modified in `browserstack.yml`.
 
 ---
 
@@ -167,7 +166,6 @@ Summary: 5 passed, 0 failed out of 5 sessions
 ## 🔍 View Test Results
 
 ### BrowserStack Dashboard
-View detailed test execution, screenshots, and logs:
 
 **Public Build URL:**
 https://automate.browserstack.com/projects/ElPais+Scraper/builds/Parallel+Execution/2?tab=sessions&public_token=01c58a69898d492aeae9573e73d02e2e046e8acd99f0c76559d4fa972626502c
